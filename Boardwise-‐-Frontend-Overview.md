@@ -148,7 +148,7 @@ All API contracts live on the per-service pages — go to:
 
 The deployed brand style guide will live at `<frontend-url>/style-guide` once built (Sprint 3 deliverable per the [Sprint Plan](../blob/main/docs/SPRINT_PLAN.md)). All component visuals must match it. If they don't, that's a bug.
 
-Until it's deployed, the [Brand Style Guide PDF in `/docs/`](../blob/main/docs/BRAND_STYLE_GUIDE.md) is the reference.
+Until it's deployed, the [Brand Style Guide PDF in `/docs/`](../blob/main/docs/BRAND_STYLE_GUIDE.pdf) is the reference.
 
 ---
 
