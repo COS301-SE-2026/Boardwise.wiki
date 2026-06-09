@@ -2,7 +2,7 @@
 
 The Vue 3 + Nuxt frontend. Overview at the top, practical reference below. **Update this page whenever you discover a pattern, a gotcha, or a decision that a teammate would benefit from knowing.**
 
-> Page owner: Hayley · Anyone can edit · Last updated: [7 June 2026]
+> Page owner: Hayley · Anyone can edit · Last updated: [9 June 2026]
 
 ---
 
