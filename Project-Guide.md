@@ -6,21 +6,7 @@ For graded documents (SRS, SAS, Coding Standards, Testing Policy, User Manual, B
 
 ---
 
-## This sprint
 
-- **Sprint:** 1 — Pre-Recess Reset
-- **Dates:** Mon 25 May → Sun 13 Jun 2026
-- **Goal:** Close Demo 1 gaps. Deploy the system to a public URL. Get the conventions, CI, and project board enforced automatically so the rest of the year can run on rails.
-- **Next demo:** Demo 2 — Fri 31 Jul 2026 (in person at IT 4-66)
-
-## This sprint's focus
-
-| Stream | Working on |
-|---|---|
-| **Frontend** | Integrating the Demo 1 community/chat pages that weren't wired up. Finish any frontend and integration still needed |
-| **Backend** | Fixing the two route inconsistencies (PATCH/DELETE listings); deploying to free-tier |
-| **DevOps** | CI pipeline with lint + build + test on every PR; branch protection |
-| **Docs** | SRS refresh; SAS skeleton; CONVENTIONS.md finalised |
 
 ---
 
