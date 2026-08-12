@@ -77,7 +77,7 @@ Deploy
      ↓
 Verify
 
-````md
+````
 # 4. GitHub Issues
 
 Individual implementation work should be represented by GitHub Issues.
