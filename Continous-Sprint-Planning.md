@@ -20,7 +20,7 @@ GitHub Projects remains the source of truth for individual work.
 
 ---
 
-# 🚨 Current Sprint — Demo 3
+# Current Sprint — Demo 3
 
 **Dates:** 12 August – 4 September 2026  
 **Demo:** 4 September 2026
@@ -35,7 +35,7 @@ GitHub Projects remains the source of truth for individual work.
 
 ---
 
-# 🔴 P0 — Must Be Completed
+# P0 — Must Be Completed
 
 ## 1. Core System
 
@@ -315,7 +315,7 @@ The demo should tell one coherent user story.
 
 ---
 
-# 📅 Sprint Timeline
+# Sprint Timeline
 
 ## Week 1 — Audit & Recovery
 
@@ -399,7 +399,7 @@ The team should be fixing problems rather than building major new functionality.
 
 ---
 
-# 🛑 Final Demo Week
+# Final Demo Week
 
 ## 31 August — Feature Freeze
 
