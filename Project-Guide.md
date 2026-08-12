@@ -1,75 +1,78 @@
-# Boardwise Wiki
+# Boardwise Project Guide
 
-Welcome. This wiki is for **operational knowledge** — API contracts, runbooks, decisions, meeting notes, troubleshooting. Things you'd want a teammate to find at 11pm without messaging anyone.
+This guide contains the operational knowledge required to understand, develop, test, deploy and maintain Boardwise.
 
-For graded documents (SRS, SAS, Coding Standards, Testing Policy, User Manual, Brand Style Guide) see the [`/docs`](../tree/main/docs) folder in the repo. **Don't put graded artefacts on the wiki.**
-
----
-
-
+The purpose of this guide is to make it possible for a team member to understand the project without needing to ask another team member for information that should already be documented.
 
 ---
 
-## Quick links
+# 1. Project Overview
 
-### Live system
-- **Frontend:** `<paste-frontend-url-once-deployed>`
-- **Backend:** `<paste-backend-url-once-deployed>`
-- **AI gateway:** `<paste-ai-url-once-deployed>`
-- **Database:** MongoDB Atlas — `boardwise` cluster
+## What is Boardwise?
 
-### Working artefacts
-- [Project board](<paste-project-board-url>)
-- [`/docs/SRS.md`](../blob/main/docs/SRS.md) — Software Requirements Specification
-- [`/docs/SAS.md`](../blob/main/docs/SAS.md) — Software Architecture Specification
+Boardwise is a board-game platform combining:
 
-### Wiki navigation
-Add page links 
+- Rulebook/game information
+- AI-assisted rule clarification
+- Community functionality
+- Events and social interaction
+- Marketplace functionality
 
 ---
 
-## The five rules (don't forget these)
+## Product Vision
 
-1. **Vertical slices only.** Nothing is done until FE + BE are integrated and demoable.
-2. **GitHub Projects is the single board.** No Trello, no parallel tracking.
-3. **Daily written standup**, fixed format. Watch for the hidden-blocker words (*guess, waiting, wish, hopefully, try, still, busy*).
-4. **Keep the date, cut scope.** Communicate before the deadline, never after.
-5. **Small finishable daily tasks** so exams and the Palesa-out week don't break us.
+Boardwise should help board-game players access information about their games, interact with their communities and resolve confusing rules.
 
----
+The key AI use case is:
 
-## Conventions cheat sheet
+> A group of friends is playing a board game and encounters a confusing, ambiguous or disputed rule. Boardwise retrieves relevant rulebook information and helps explain the rule.
 
-Full details in [`CONVENTIONS.md`](will be uploaded to github soon). The 30-second version:
-
-- **Branches:** `<stream>/<type>/<issue>-<short-desc>` → e.g. `fe/feature/42-listing-card`. Streams: `fe` `be` `int`. Types: `feature` `bug` `task` `chore` `docs`.
-- **Commits:** Conventional Commits → `feat(marketplace): add create-listing endpoint`. Imperative mood, lowercase, no full stop.
-- **Promotion flow:** `fe|be|int/...` → its stream branch (`frontend-dev` / `backend-dev` / `integration`) → `dev` → `main`. Never PR straight to `main`.
-- **camelCase on the wire.** Always. Even from Python (Pydantic `alias_generator=to_camel`).
-- **No verbs in API paths.** The HTTP method is the verb. `PATCH /api/marketplace/listings/{id}`, never `/update/`.
+The AI should be grounded in the available rulebook information rather than functioning as an unrelated generic chatbot.
 
 ---
 
-## Definition of Done
+# 2. Team & Ownership
 
-A slice is **Done** only when **all six** are true:
+The team works using ownership of larger areas rather than assigning every technical task centrally.
 
-1. Code is merged via a reviewed PR (passed through "To Review").
-2. Backend + frontend are integrated and working together — not in isolation.
-3. It runs on the deployed environment, not just localhost.
-4. Unit tests pass + build is green.
-5. All acceptance criteria (Given/When/Then) on the issue are met.
-6. Wiki updated if an API contract or setup step changed.
+The sprint plan defines the outcomes that must be achieved.
+
+Each owner is responsible for identifying the GitHub Issues and implementation tasks required for their area.
+
+### Current ownership
+
+- **Karabo:** RAG / AI and Vault-related work
+- **Bandile:** Marketplace-related work
+- **Njabulo:** Remaining platform/backend work
+- **Hayley:** Team leadership, majority of design and frontend work
+- **Palesa:** Frontend support, accessibility and UI support
+
+Ownership does not remove the need for collaboration.
+
+A feature is only considered complete when it is integrated with the rest of the system.
 
 ---
 
-## Need help?
+# 3. Development Workflow
 
-- **Stuck on a ticket:** raise it in the daily Discord standup as `🚧 Blocker`. Don't wait for Friday.
-- **Don't know who owns something:** check the [Decision Log](./Decision-Log) or ask in `#general`.
-- **Found a bug:** file an issue with the `type:bug` label.
-- **Found a doc gap:** fix it. The wiki is yours to edit — that's the point.
+## Standard workflow
 
----
-
-*Page owner: Hayley · Last updated: 7 June 2026*
+```text
+GitHub Issue
+     ↓
+Branch
+     ↓
+Development
+     ↓
+Pull Request
+     ↓
+Code Review
+     ↓
+CI
+     ↓
+Merge
+     ↓
+Deploy
+     ↓
+Verify
